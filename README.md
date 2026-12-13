@@ -71,7 +71,7 @@
 
 ## 从源码构建
 
-桌面程序使用 C#、WinForms 和 WebView2，前端为原生 JavaScript。以下命令均在仓库根目录的 Windows PowerShell 中执行。使用 x64 .NET Framework 4.x 自带的 C# 编译器，保留 `assets`、`web`、`data` 和 `vision` 中的静态资源。
+桌面程序使用 C#、WinForms 和 WebView2，前端为原生 JavaScript。在 Windows 上用 PowerShell 7 打开仓库根目录，执行以下命令。构建脚本调用 x64 .NET Framework 4.x 自带的 C# 编译器。若系统策略禁止运行脚本，可以直接使用[便携版](https://github.com/NEUstu/Thorns-Garrison-Assistant/archive/refs/heads/windows-x64.zip)，无需修改系统策略。
 
 首次编译时，`build.ps1` 会自动把 `resources` 中的 1,402 张 WebP 图鉴图片还原到 `assets`，并用 `assets/thorns.png` 生成程序图标。主头像和文档图片可以直接查看。编译前请确认根目录有以下三个 DLL。如果源码包缺少这些文件，可从 NuGet 包 `Microsoft.Web.WebView2`（本版使用 `1.0.3537.50`）中取出并复制到根目录。
 
