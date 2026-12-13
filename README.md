@@ -8,7 +8,7 @@
   《明日方舟》卫戍协议·规程　｜　国服序列Ⅰ　｜　Windows x64
 </p>
 <p align="center">
-  <a href="https://github.com/NEUstu/Thorns-Garrison-Assistant/releases/latest"><b>下载 Windows x64 便携包</b></a> ·
+  <a href="https://github.com/NEUstu/Thorns-Garrison-Assistant/archive/refs/heads/windows-x64.zip"><b>下载 Windows x64 便携包</b></a> ·
   <a href="使用说明.md">使用说明</a> ·
   <a href="tests/Vision.md">截图识别</a> ·
   <a href="tools/damage.md">伤害试算</a> ·
@@ -21,7 +21,7 @@
 
 ## 在 Windows 上开始使用
 
-1. 在 [Releases](https://github.com/NEUstu/Thorns-Garrison-Assistant/releases) 选择文件名以 `Windows-x64.zip` 结尾的便携包，完整解压后双击 **棘刺是一直在C的.exe**，保留同目录的 DLL 和资源文件夹。从 GitHub 的 **Code → Download ZIP** 下载的是源代码，可按下方[从源码构建](#从源码构建)生成程序。
+1. 下载 [Windows x64 便携包](https://github.com/NEUstu/Thorns-Garrison-Assistant/archive/refs/heads/windows-x64.zip)，完整解压到可写文件夹，双击 **棘刺是一直在C的.exe**。首次启动会自动还原图鉴，请保留同目录的 DLL 和资源文件夹。也可以切换到 [windows-x64 分支](https://github.com/NEUstu/Thorns-Garrison-Assistant/tree/windows-x64) 后选择 **Code → Download ZIP**。`main` 分支提供[源码](https://github.com/NEUstu/Thorns-Garrison-Assistant/archive/refs/heads/main.zip)，可按下方[从源码构建](#从源码构建)生成程序。
 2. 推荐使用 Windows 11 x64。启动需要 Microsoft Edge WebView2 运行时，读图需要系统简体中文 OCR，识别场上干员还需要 Windows 机器学习组件。便携包运行无需 Python、Node.js 或本地服务器。
 3. 没开游戏也能试。点 **本局 → 试读样图**，检查盟约、领袖与特训敌人。确认无误后点 **合并进本局**。只想试算时，在空编队点 **叠层示例**，进入 **叠层计算器 → 读取当前编队**。
 

@@ -53,6 +53,6 @@ try {
   foreach($p in $pngs){$icon.Write($p)}
 } finally { $icon.Dispose(); $original.Dispose() }
 $csc=Join-Path $env:windir 'Microsoft.NET\Framework64\v4.0.30319\csc.exe'
-& $csc /nologo /optimize+ /target:winexe /codepage:65001 /platform:x64 '/out:棘刺是一直在C的.exe' /win32icon:assets\thorns.ico /r:System.Core.dll /r:System.Windows.Forms.dll /r:System.Web.Extensions.dll /r:System.Drawing.dll /r:Microsoft.Web.WebView2.Core.dll /r:Microsoft.Web.WebView2.WinForms.dll src\*.cs
+& $csc /nologo /optimize+ /target:winexe /codepage:65001 /platform:x64 '/out:棘刺是一直在C的.exe' /win32icon:assets\thorns.ico /r:System.Core.dll /r:System.IO.Compression.dll /r:System.IO.Compression.FileSystem.dll /r:System.Windows.Forms.dll /r:System.Web.Extensions.dll /r:System.Drawing.dll /r:Microsoft.Web.WebView2.Core.dll /r:Microsoft.Web.WebView2.WinForms.dll src\*.cs
 if($LASTEXITCODE){throw 'compile error'}
 

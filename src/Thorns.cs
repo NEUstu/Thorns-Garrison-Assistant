@@ -102,6 +102,7 @@ class ThornsWindow:Form {
     }
     async void Boot(object sender,EventArgs args){
         try{
+            await Task.Run(()=>Gallery.Restore(root));
             var env=await CoreWebView2Environment.CreateAsync(null,reviewing?Path.Combine(root,"cache","profile"):local);
             await surface.EnsureCoreWebView2Async(env);
             var w=surface.CoreWebView2;
